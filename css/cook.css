@@ -1,0 +1,228 @@
+
+/* 全体 */
+.faculty-container {
+    max-width: 960px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+    color: #333;
+}
+
+/* 学部タイトル */
+.faculty-title {
+    font-family: 'Cherry Bomb One', sans-serif;
+    font-size: 2.5rem;
+    text-align: center;
+    color: #ffcc00;
+    text-shadow: 2px 2px 0px #333, -2px -2px 0px #333, 2px -2px 0px #333, -2px 2px 0px #333;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+}
+
+/* 各セクションの枠組み */
+.faculty-section {
+    background: #fff;
+    border: 2px solid #333;
+    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 35px;
+    box-shadow: 5px 5px 0px #333;
+}
+
+/* セクション見出し */
+.faculty-section h2 {
+    font-size: 1.4rem;
+    position: relative;
+    padding-left: 15px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #111;
+    border-left: 6px solid #ff5500; 
+}
+
+/* 文章のスタイル */
+.faculty-section p {
+    font-size: 1rem;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* 特徴リスト (数字付き) */
+.feature-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.feature-list li {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: flex-start;
+}
+
+.feature-list li:last-child {
+    margin-bottom: 0;
+}
+
+.feature-list .num {
+    background: #ff5500;
+    color: #fff;
+    font-weight: bold;
+    border-radius: 50%;
+    width: 26px;
+    height: 26px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+    flex-shrink: 0;
+    font-size: 0.9rem;
+}
+
+/* カリキュラム説明文 */
+.curriculum-desc {
+    background: #fdfaf4;
+    padding: 15px;
+    border-radius: 5px;
+    border-left: 3px solid #ffcc00;
+}
+
+/* PICK UP 講義のタグ風リスト */
+.pickup-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.pickup-list li {
+    background: #f0f0f0;
+    border: 1px solid #ccc;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.95rem;
+    color: #444;
+    box-shadow: 2px 2px 0px #ddd;
+}
+
+/* 就職率 */
+.employment-rate-box {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    background: #fff0eb;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px dashed #ff5500;
+}
+
+.employment-rate-box .label {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.employment-rate-box .rate-num {
+    font-family: 'Cherry Bomb One', sans-serif;
+    font-size: 3.5rem;
+    color: #ff5500;
+    line-height: 1;
+}
+
+.employment-rate-box .percent {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ff5500;
+    margin-left: 5px;
+}
+
+/* 戻るボタン */
+.back-btn-wrap {
+    text-align: center;
+    margin-top: 50px;
+}
+
+.back-btn {
+    display: inline-block;
+    background: #333;
+    color: #fff;
+    padding: 12px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    box-shadow: 3px 3px 0px #aaa;
+    transition: all 0.2s ease;
+}
+
+.back-btn:hover {
+    background: #ff5500;
+    box-shadow: none;
+    transform: translate(3px, 3px);
+}
+
+/* スマホ用 */
+@media (max-width: 600px) {
+    .faculty-title {
+        font-size: 2rem;
+    }
+    .faculty-section {
+        padding: 20px;
+    }
+    .pickup-list {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .pickup-list li {
+        text-align: center;
+    }
+    .employment-rate-box {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+}
+
+.site-menu ul li a {
+    font-family: "Times New Roman", "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", serif;
+}
+
+.title {
+    font-family: "Times New Roman", "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", serif;
+}
+
+.faculty-title {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("../images/homepage/cook.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff !important;
+    padding: 60px 0;
+    text-align: center;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px; /* 文字と文字の間の隙間の広さ */
+
+    font-family: "Times New Roman", "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", serif !important;
+}
+
+.faculty-title::before {
+    content: "学部";
+    font-size: 0.45em; 
+    font-weight: normal;
+    letter-spacing: 0.1em;
+}
+
+.faculty-title::after {
+    content: "世界に通用する一流の料理人の養成。";
+    font-size: 0.45em; 
+    font-weight: normal;
+    margin-top: 5px;
+}

@@ -1,0 +1,157 @@
+.title {
+    height: 310px;
+    /* 画像フォルダ名を変更していない場合はこのままでOKです */
+    background-image: url(../images/concept/haikei.png);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+    text-shadow: 1px 1px 10px #4b2c14;
+}
+
+.title h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 32pt;
+    font-weight: bold;
+}
+
+.title p {
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.feature {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 930px;
+    max-width: 90%;
+    margin-top: 75px;
+    margin-left: auto;
+    margin-right: auto;
+    align-items: center;
+}
+
+.feature-text {
+    max-width: 500px;
+    margin-right: 40px;
+}
+
+.reverse {
+    flex-direction: row-reverse;
+}
+
+.reverse .feature-text {
+    margin-left: 40px;
+    margin-right: 0;
+}
+
+.feature-text h2 {
+    font-size: 22px;
+    font-weight: bold;
+    line-height: 30px;
+}
+
+.feature-text h2::after {
+    content: '';
+    display: block;
+    width: 36px;
+    height: 3px;
+    background-color: #000000;
+    margin-top: 20px;
+}
+
+.feature-text p {
+    font-size: 15px;
+    line-height: 28px;
+    margin-top: 25px;
+}
+
+.feature img {
+    width: 390px;
+    max-width: 100%;
+    height: auto;
+}
+
+.about-text {
+    width: 930px;
+    max-width: 90%;
+    background-color: #f8f8f8;
+    padding: 50px 60px;
+    margin-top: 55px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-text h2 {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.about-text h2::after {
+    content: '';
+    display: block;
+    width: 36px;
+    height: 3px;
+    background-color: #000000;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-text p {
+    font-size: 15px;
+    line-height: 28px;
+    margin-top: 20px;
+}
+
+.footer {
+    margin-top: 100px;
+}
+
+.site-menu ul li a {
+    font-family: "Times New Roman", "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", serif;
+}
+
+@media screen and (max-width: 768px) {
+    .title {
+        height: 240px;
+    }
+    
+    .title h1 {
+        font-size: 24pt;
+    }
+
+    .feature {
+        flex-direction: column;
+        margin-top: 50px;
+    }
+
+    .feature.reverse {
+        flex-direction: column;
+    }
+
+    .feature-text {
+        max-width: 100%;
+        margin-right: 0;
+        margin-bottom: 30px;
+    }
+
+    .reverse .feature-text {
+        margin-left: 0;
+        margin-bottom: 30px;
+    }
+
+    .feature img {
+        width: 100%;
+    }
+
+    .about-text {
+        padding: 40px 20px;
+    }
+}
